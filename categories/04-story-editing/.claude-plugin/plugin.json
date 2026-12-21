@@ -1,0 +1,26 @@
+{
+  "name": "iinkwell-story-editing",
+  "version": "0.1.0",
+  "description": "The critique phase: coverage, continuity, exposition, stakes, and sensitivity reads.",
+  "author": {
+    "name": "iinkwell",
+    "url": "https://github.com/iinkwell"
+  },
+  "repository": "https://github.com/iinkwell/screenwriting-subagents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "coverage",
+    "continuity",
+    "exposition",
+    "stakes",
+    "sensitivity",
+    "script-doctor"
+  ],
+  "agents": [
+    "./continuity-checker.md",
+    "./exposition-auditor.md",
+    "./sensitivity-consultant.md",
+    "./stakes-escalator.md",
+    "./story-analyst.md"
+  ]
+}

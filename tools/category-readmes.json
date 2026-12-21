@@ -1,0 +1,30 @@
+{
+  "01-development": {
+    "intro": "The blank-page phase. These agents turn a raw idea into a logline, a world with rules, characters with engines, verified research, and a theme worth arguing about.",
+    "combos": ["**New idea:** logline-crafter → character-architect + world-builder → theme-weaver", "**Period or procedural project:** research-specialist → world-builder → character-architect", "**Notes say 'the characters aren't landing':** character-architect → theme-weaver"]
+  },
+  "02-structure": {
+    "intro": "The architecture phase. These agents give a story its spine, break it into scenes, plan seasons, and catch pacing problems before a single page is written.",
+    "combos": ["**Feature outline:** beat-sheet-architect → scene-card-outliner → pacing-diagnoser", "**Season break:** series-arc-planner → beat-sheet-architect (per episode) → scene-card-outliner", "**Outline feels slow:** pacing-diagnoser → stakes-escalator (story editing)"]
+  },
+  "03-drafting": {
+    "intro": "The writers' room. These agents write pages from scene cards, then pass them through specialists for dialogue, voice, comedy, action, and openings.",
+    "combos": ["**Cards to pages:** scene-drafter → dialogue-specialist → voice-differentiator", "**Comedy episode:** scene-drafter → dialogue-specialist → comedy-punch-up", "**Action feature:** scene-drafter → action-choreographer → line-trimmer (production prep)", "**Pilot sample:** cold-open-specialist → scene-drafter"]
+  },
+  "04-story-editing": {
+    "intro": "The critique phase. Every agent here is read-only: they read the whole project and report, so they can run in parallel without touching your pages.",
+    "combos": ["**Full notes pass:** story-analyst + continuity-checker + exposition-auditor + stakes-escalator in parallel → notes-reconciler (showrunner)", "**Before sending out:** story-analyst → sensitivity-consultant", "**After a big rewrite:** continuity-checker"]
+  },
+  "05-production-prep": {
+    "intro": "The greenlight phase. These agents make a script clean, the right length, playable aloud, broken down for production, and ready for network or platform review.",
+    "combos": ["**Lock the draft:** line-trimmer → fountain-formatter → continuity-checker (story editing)", "**Production handoff:** fountain-formatter → script-supervisor-prep → standards-and-practices", "**Before a table read:** table-read-simulator → dialogue-specialist (drafting)"]
+  },
+  "06-packaging": {
+    "intro": "The sell phase. These agents position a project in the market and write the materials that get it read, bought, and watched.",
+    "combos": ["**Going out to reps:** comp-title-analyst → query-and-synopsis-writer", "**Pitch meeting:** comp-title-analyst → pitch-deck-writer → trailer-copy-writer (taglines)", "**Sizzle reel:** trailer-copy-writer → pitch-deck-writer"]
+  },
+  "07-showrunner": {
+    "intro": "Meta agents that run the room. The orchestrator decides who works on what; the reconciler turns everyone's notes into one plan.\n\n> Subagents can't start other subagents. To let the orchestrator dispatch the staff itself, run it as your main agent: `claude --agent showrunner-orchestrator`. Invoked as a subagent, it returns a dispatch plan for your main session to run.",
+    "combos": ["**Whole-pipeline job:** showrunner-orchestrator (as main agent) dispatching any department", "**Contradictory notes:** notes-reconciler", "**Full notes pass:** showrunner-orchestrator → critics in parallel → notes-reconciler"]
+  }
+}

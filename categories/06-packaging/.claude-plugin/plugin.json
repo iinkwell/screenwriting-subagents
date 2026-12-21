@@ -1,0 +1,25 @@
+{
+  "name": "iinkwell-packaging",
+  "version": "0.1.0",
+  "description": "The sell phase: decks, synopses, queries, comps, and trailer copy.",
+  "author": {
+    "name": "iinkwell",
+    "url": "https://github.com/iinkwell"
+  },
+  "repository": "https://github.com/iinkwell/screenwriting-subagents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "pitch-deck",
+    "synopsis",
+    "query-letter",
+    "comps",
+    "trailer",
+    "tagline"
+  ],
+  "agents": [
+    "./comp-title-analyst.md",
+    "./pitch-deck-writer.md",
+    "./query-and-synopsis-writer.md",
+    "./trailer-copy-writer.md"
+  ]
+}

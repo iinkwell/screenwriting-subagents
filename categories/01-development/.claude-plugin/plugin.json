@@ -1,0 +1,26 @@
+{
+  "name": "iinkwell-development",
+  "version": "0.1.0",
+  "description": "The blank-page phase: loglines, worlds, characters, research, and theme.",
+  "author": {
+    "name": "iinkwell",
+    "url": "https://github.com/iinkwell"
+  },
+  "repository": "https://github.com/iinkwell/screenwriting-subagents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "logline",
+    "worldbuilding",
+    "series-bible",
+    "character",
+    "research",
+    "theme"
+  ],
+  "agents": [
+    "./character-architect.md",
+    "./logline-crafter.md",
+    "./research-specialist.md",
+    "./theme-weaver.md",
+    "./world-builder.md"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "iinkwell",
+  "owner": {
+    "name": "iinkwell",
+    "url": "https://github.com/iinkwell"
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "description": "31 Claude Code subagents for screenwriters, writers' rooms, and studios, organized in 7 departments from blank page to pitch."
+  },
+  "plugins": [
+    {
+      "name": "iinkwell-screenwriting",
+      "source": "./plugins/screenwriting",
+      "description": "The whole iinkwell writers' room in one install: 31 specialist agents, six slash commands (/setup-script, /coverage, /punch-up, /table-read, /pitch-kit, /compile), Final Draft, Fountain and PDF translation, voice calibration, and notes-only mode by default.",
+      "version": "0.1.0",
+      "category": "screenwriting",
+      "keywords": [
+        "screenwriting",
+        "writers-room",
+        "final-draft",
+        "fountain",
+        "coverage",
+        "pitch",
+        "tv",
+        "film"
+      ]
+    },
+    {
+      "name": "iinkwell-development",
+      "source": "./categories/01-development",
+      "description": "The blank-page phase: loglines, worlds, characters, research, and theme.",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": [
+        "logline",
+        "worldbuilding",
+        "series-bible",
+        "character",
+        "research",
+        "theme"
+      ]
+    },
+    {
+      "name": "iinkwell-structure",
+      "source": "./categories/02-structure",
+      "description": "The architecture phase: beat sheets, season arcs, scene cards, and pacing checks.",
+      "version": "0.1.0",
+      "category": "structure",
+      "keywords": [
+        "beat-sheet",
+        "save-the-cat",
+        "story-circle",
+        "outline",
+        "season-arc",
+        "pacing"
+      ]
+    },
+    {
+      "name": "iinkwell-drafting",
+      "source": "./categories/03-drafting",
+      "description": "The writers' room: pages, dialogue, voice, comedy, action, and cold opens.",
+      "version": "0.1.0",
+      "category": "drafting",
+      "keywords": [
+        "screenplay",
+        "fountain",
+        "dialogue",
+        "comedy",
+        "action",
+        "teaser"
+      ]
+    },
+    {
+      "name": "iinkwell-story-editing",
+      "source": "./categories/04-story-editing",
+      "description": "The critique phase: coverage, continuity, exposition, stakes, and sensitivity reads.",
+      "version": "0.1.0",
+      "category": "editing",
+      "keywords": [
+        "coverage",
+        "continuity",
+        "exposition",
+        "stakes",
+        "sensitivity",
+        "script-doctor"
+      ]
+    },
+    {
+      "name": "iinkwell-production-prep",
+      "source": "./categories/05-production-prep",
+      "description": "The greenlight phase: formatting, trims, table reads, breakdowns, and S&P.",
+      "version": "0.1.0",
+      "category": "production",
+      "keywords": [
+        "formatting",
+        "page-count",
+        "table-read",
+        "breakdown",
+        "standards-and-practices"
+      ]
+    },
+    {
+      "name": "iinkwell-packaging",
+      "source": "./categories/06-packaging",
+      "description": "The sell phase: decks, synopses, queries, comps, and trailer copy.",
+      "version": "0.1.0",
+      "category": "marketing",
+      "keywords": [
+        "pitch-deck",
+        "synopsis",
+        "query-letter",
+        "comps",
+        "trailer",
+        "tagline"
+      ]
+    },
+    {
+      "name": "iinkwell-showrunner",
+      "source": "./categories/07-showrunner",
+      "description": "Meta agents that run the room and reconcile notes into one plan.",
+      "version": "0.1.0",
+      "category": "orchestration",
+      "keywords": [
+        "orchestration",
+        "showrunner",
+        "notes",
+        "revision-plan"
+      ]
+    }
+  ]
+}

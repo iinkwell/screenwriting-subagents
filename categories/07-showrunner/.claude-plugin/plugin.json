@@ -1,0 +1,21 @@
+{
+  "name": "iinkwell-showrunner",
+  "version": "0.1.0",
+  "description": "Meta agents that run the room and reconcile notes into one plan.",
+  "author": {
+    "name": "iinkwell",
+    "url": "https://github.com/iinkwell"
+  },
+  "repository": "https://github.com/iinkwell/screenwriting-subagents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "orchestration",
+    "showrunner",
+    "notes",
+    "revision-plan"
+  ],
+  "agents": [
+    "./notes-reconciler.md",
+    "./showrunner-orchestrator.md"
+  ]
+}

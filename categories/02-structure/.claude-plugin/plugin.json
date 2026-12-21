@@ -1,0 +1,25 @@
+{
+  "name": "iinkwell-structure",
+  "version": "0.1.0",
+  "description": "The architecture phase: beat sheets, season arcs, scene cards, and pacing checks.",
+  "author": {
+    "name": "iinkwell",
+    "url": "https://github.com/iinkwell"
+  },
+  "repository": "https://github.com/iinkwell/screenwriting-subagents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "beat-sheet",
+    "save-the-cat",
+    "story-circle",
+    "outline",
+    "season-arc",
+    "pacing"
+  ],
+  "agents": [
+    "./beat-sheet-architect.md",
+    "./pacing-diagnoser.md",
+    "./scene-card-outliner.md",
+    "./series-arc-planner.md"
+  ]
+}

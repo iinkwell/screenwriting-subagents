@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<FinalDraft DocumentType="Script" Template="No" Version="5">
+  <Content>
+    <Paragraph Type="Action">
+      <Text>FADE IN:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" Number="1">
+      <Text>EXT. DINER PARKING LOT - NIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rain hammers a single neon sign: OPEN 24 HOURS. The "4" flickers.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>MAYA (30s, server's apron over a nursing-school hoodie) sprints from a dead hatchback to the door.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" Number="2">
+      <Text>INT. DINER - CONTINUOUS</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Empty booths. One customer: DEL (60s), nursing a coffee he paid for an hour ago.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MAYA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Sorry. Car died. Again.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>DEL</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical">
+      <Text>(not looking up)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You say that like it's news.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MAYA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's news to my manager.</Text>
+    </Paragraph>
+    <Paragraph>
+      <DualDialogue>
+      <Paragraph Type="Character">
+      <Text>DEL</Text>
+    </Paragraph>
+      <Paragraph Type="Dialogue">
+      <Text>He's not here.</Text>
+    </Paragraph>
+      <Paragraph Type="Character">
+      <Text>MAYA</Text>
+    </Paragraph>
+      <Paragraph Type="Dialogue">
+      <Text>That's the only good news.</Text>
+    </Paragraph>
+      </DualDialogue>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>She ties on her apron, eyes the clock: 11:58.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" Alignment="Center">
+      <Text>THE CLOCK STRIKES MIDNIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>DEL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You know what happens at midnight in this place? Nothing. Nothing has happened at midnight here in forty years. Not one thing. I've been coming here since before your mother was born, sitting in this exact booth, ordering this exact coffee, and I can tell you with absolute certainty that nothing will happen tonight either, so you can stop looking at that door like somebody's about to walk through it.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The door opens. A WOMAN IN A WET WEDDING DRESS stands there.</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" StartsNewPage="Yes" Number="3">
+      <Text>INT. DINER KITCHEN - LATER</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Maya peers through the order window.</Text>
+    </Paragraph>
+  </Content>
+  <TitlePage>
+    <Content>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text>The Night Shift</Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text>Written by</Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text>A. Writer</Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Center" Type="Action"><Text></Text></Paragraph>
+      <Paragraph Alignment="Left" Type="Action"><Text>December 2026</Text></Paragraph>
+      <Paragraph Alignment="Left" Type="Action"><Text>rep@example.com</Text></Paragraph>
+    </Content>
+  </TitlePage>
+</FinalDraft>

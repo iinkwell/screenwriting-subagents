@@ -1,0 +1,21 @@
+{
+  "name": "iinkwell-screenwriting",
+  "version": "0.1.0",
+  "description": "The whole iinkwell writers' room in one install: 31 specialist agents, six slash commands (/setup-script, /coverage, /punch-up, /table-read, /pitch-kit, /compile), Final Draft, Fountain and PDF translation, voice calibration, and notes-only mode by default.",
+  "author": {
+    "name": "iinkwell",
+    "url": "https://github.com/iinkwell"
+  },
+  "repository": "https://github.com/iinkwell/screenwriting-subagents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "screenwriting",
+    "writers-room",
+    "final-draft",
+    "fountain",
+    "coverage",
+    "pitch",
+    "tv",
+    "film"
+  ]
+}

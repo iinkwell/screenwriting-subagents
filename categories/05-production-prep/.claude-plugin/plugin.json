@@ -1,0 +1,25 @@
+{
+  "name": "iinkwell-production-prep",
+  "version": "0.1.0",
+  "description": "The greenlight phase: formatting, trims, table reads, breakdowns, and S&P.",
+  "author": {
+    "name": "iinkwell",
+    "url": "https://github.com/iinkwell"
+  },
+  "repository": "https://github.com/iinkwell/screenwriting-subagents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "formatting",
+    "page-count",
+    "table-read",
+    "breakdown",
+    "standards-and-practices"
+  ],
+  "agents": [
+    "./fountain-formatter.md",
+    "./line-trimmer.md",
+    "./script-supervisor-prep.md",
+    "./standards-and-practices.md",
+    "./table-read-simulator.md"
+  ]
+}

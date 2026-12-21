@@ -1,0 +1,27 @@
+{
+  "name": "iinkwell-drafting",
+  "version": "0.1.0",
+  "description": "The writers' room: pages, dialogue, voice, comedy, action, and cold opens.",
+  "author": {
+    "name": "iinkwell",
+    "url": "https://github.com/iinkwell"
+  },
+  "repository": "https://github.com/iinkwell/screenwriting-subagents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "screenplay",
+    "fountain",
+    "dialogue",
+    "comedy",
+    "action",
+    "teaser"
+  ],
+  "agents": [
+    "./action-choreographer.md",
+    "./cold-open-specialist.md",
+    "./comedy-punch-up.md",
+    "./dialogue-specialist.md",
+    "./scene-drafter.md",
+    "./voice-differentiator.md"
+  ]
+}
